@@ -1,0 +1,81 @@
+body {
+    background-color: #79C1F3;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card {
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 100px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.title-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 30px;
+}
+
+.icon {
+    font-size: 35px;
+}
+
+.title {
+    margin-right: 8px;
+}
+
+.form {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #EDEEF0;
+    border-radius: 30px;
+}
+
+form input {
+    border: none;
+    outline: none;
+    background-color: transparent;
+    font-size: 17px;
+    padding: 15px;
+}
+
+form button {
+    border: none;
+    background-color: #2FCE2B;
+    border-radius: 50%;
+    font-size: 25px;
+    font-weight: 900;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu-title {
+    text-align: center;
+    padding: 30px;
+    color: green;
+    font-weight: 700;
+}
+
+.list-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #EDEEF0;
+    border-radius: 10px;
+    padding: 15px;
+    font-size: 20px;
+}
+
+.btns {
+    border: none;
+    background-color: transparent;
+    font-size: 25px;
+    margin-left: 5px;
+}
